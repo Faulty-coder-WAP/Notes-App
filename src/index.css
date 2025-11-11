@@ -1,0 +1,136 @@
+* {
+  font-family: monospace;
+}
+
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.taskAdd {
+  height: 100;
+  width: 100;
+  padding: 20px;
+  margin: 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  width: 32rem;
+
+}
+
+.title {
+  background-color: black;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  outline: none;
+  color: white;
+  font-size: larger;
+  font-weight: 700;
+}
+
+textarea {
+  background-color: black;
+  border: 2px solid white;
+  outline: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: small;
+  height: auto;
+
+}
+
+.notesList {
+  height: 80vh;
+  width: 50%;
+  padding: 0px 20px;
+  height: fit-content;
+}
+
+.subbtn {
+  border-radius: 6px;
+  font-size: larger;
+  font-weight: 800;
+}
+
+
+
+.yn {
+  font-weight: 900;
+  font-size: x-large;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.notescard {
+  background-color: rgb(255, 255, 255);
+  height: 16rem;
+  width: 14rem;
+  border-radius: 15px;
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px 15px;
+}
+
+.notescard h3 {
+  font-size: x-large;
+  color: black;
+  overflow-wrap: break-word;
+}
+
+.notescard p {
+  font-size: small;
+  margin: 5px;
+  color: rgb(105, 105, 105);
+  text-align: center;
+  overflow-wrap: break-word;
+}
+.notescard button {
+  background-color: red;
+  color: white;
+  outline: none;
+  border: none;
+  padding: 6px;
+}
+@media (max-width:790px) 
+{
+  .taskAdd{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+   .notesList{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    width: fit-content;
+    justify-content: center;
+    align-items: center;
+   }
+   .cards{
+    gap: 20px;
+    flex-shrink: 1fr;
+    justify-content: center;
+    align-items: center;
+   }
+  
+}
